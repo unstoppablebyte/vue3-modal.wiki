@@ -18,8 +18,7 @@ const app = createApp(YourComponent);
 app.use(Modal);
 ...
 // in your template
-<modal :show="true"
-/>
+<modal :show="true" ... />
 ```
 
 ## props

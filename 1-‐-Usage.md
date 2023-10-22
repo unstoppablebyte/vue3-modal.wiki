@@ -30,7 +30,7 @@ app.use(Modal);
 | `show`                     | `Boolean`  | false         | Modal visibility                 |
 | `type`                     | `String`   | small         | Modal size (small, medium, large, full-screen) |
 | `title`                    | `String`   | Modal         | The title of the modal if custom head is not provided only |
-| `headerClasses`            | `String|Array|Object | null | Additional classes to modal header |
+| `headerClasses`            | `String|Array|Object` | null | Additional classes to modal header |
 | `hideHeader`               | `Boolean`  | false         | If you dont need the header at all |
 | `bodyClasses`              | `String|Array|Object` | null | Additional classes the modal body |
 | `footerClasses`            | `String|Array|Object` | null | Additional classes the modal footer |

@@ -18,7 +18,9 @@ const app = createApp(YourComponent);
 app.use(Modal);
 ...
 // in your template
-<modal :show="true" ... />
+<modal :show="true" ...>
+    Modal body
+</modal>
 ```
 
 ## props
@@ -47,3 +49,25 @@ import 'vue3-modal-dialog/dist/modal-transitions.css';
 | name                 | arguments   | explain                         |
 | :------------------- | :---------- | :------------------------------ |
 | close                | value       | A true/false value              |
+```
+
+## slots
+| name                 | explain                         |
+| :------------------- | :------------------------------ |
+| default              | The default slot for the body
+| header               | If you need to add custom components in your header |
+| footer               | If you need to add custom components in your footer |
+
+```vue
+<modal>
+    <template #header>
+        Custom header
+    </template>
+
+    Modal body
+
+    <template #footer>
+        Custom footer
+    </template>
+</modal>
+```

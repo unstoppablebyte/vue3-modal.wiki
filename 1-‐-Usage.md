@@ -9,45 +9,42 @@ npm i -S vue3-modal-dialog
 
 ```javascript
 // import and use
-import 'vue3-ios-picker/dist/ios-picker.css';
-import IosPicker from 'vue-ios-picker';
+import 'vue3-modal-dialog/dist/modal.css';
+import Modal from 'vue3-modal-dialog';
 
 import YourComponent from './YourComponent.vue';
 
 const app = createApp(YourComponent);
-app.use(IosPicker);
+app.use(Modal);
 ...
 // in your template
-<ios-picker ref="ios-picker" :configuration="data" @update="onUpdateData(selectedGroupIndex, selectedListIndex, selectedValue)" />
+<modal :show="true"
+/>
 ```
 
 ## props
 
 | name                       | type       |  default      | explain                          |
 | :------------------------- | :--------- | :------------ | :------------------------------- |
-| `configuration`            | `Array`    | []            | IosPicker initial data configuration array of objects |
+| `show`                     | `Boolean`  | false         | Modal visibility                 |
+| `type`                     | `String`   | small         | Modal size (small, medium, large, full-screen) |
+| `title`                    | `String`   | Modal         | The title of the modal if custom head is not provided only |
+| `headerClasses`            | `String|Array|Object | null | Additional classes to modal header |
+| `hideHeader`               | `Boolean`  | false         | If you dont need the header at all |
+| `bodyClasses`              | `String|Array|Object` | null | Additional classes the modal body |
+| `footerClasses`            | `String|Array|Object` | null | Additional classes the modal footer |
+| `hideFooter`               | `Boolean`  | false         | If you dont need the footer at all |
+| `closeOnOverlayClick`      | `Boolean`  | false         | If you need to enable/disable the modal overlay click |
+| `closeOnEscape`            | `Boolean`  | false         | If you want to enable/disable closing the modal on press escape button |
+| `lockHtmlScroll`           | `Boolean`  | false         | You you need when modal is opened/close to disable scroll on the html element |
+| `transition`               | `String`   | fade          | The modal open/close transition. By default the transition css is not imported in the modal style and will only perform show/hide effect. to include the modal-transitions.css file.
 
-## configuration
+## transitions
 ```
-[
-    {
-        currentIndex: 0, // Current index of current group's list
-        flex: 1, // Group weights in parent width 1..12
-        list: ['item 1', 'item 2'], // List of the group
-        onClick: function (currentGroupIndex, selectedItemIndex) {}, // Click event on the middle layer of this group, pass two arguments, this group index currentGroupIndex and selected item index selectedItemIndex of this group
-        textAlign: 'center', // left center or right in item block
-        className: 'some class name', // Your custom class name for this group
-        // DIVIDER
-        divider: true, // If it is true, then onClick, list, and currentIndex will be not used
-        text: 'Some text', // Just used when divider is true
-    }
-]
+import 'vue3-modal-dialog/dist/modal-transitions.css';
 ```
 
 ## events
 | name                 | arguments   | explain                         |
 | :------------------- | :---------- | :------------------------------ |
-| update               | selectedGroupIndex | the index from selected group |
-|                      | selectedItemIndex  | the selected item index from group list |
-|                      | selectedValue      | the selected item value |
-|                      | newConfiguration   | gives your configuration with updated currentIndex on the current group |
+| close                | value       | A true/false value              |

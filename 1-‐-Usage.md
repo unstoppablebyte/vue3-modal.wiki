@@ -49,7 +49,6 @@ import 'vue3-modal-dialog/dist/modal-transitions.css';
 | name                 | arguments   | explain                         |
 | :------------------- | :---------- | :------------------------------ |
 | close                | value       | A true/false value              |
-```
 
 ## slots
 | name                 | explain                         |

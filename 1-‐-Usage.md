@@ -30,10 +30,10 @@ app.use(Modal);
 | `show`                     | `Boolean`  | false         | Modal visibility                 |
 | `type`                     | `String`   | small         | Modal size (small, medium, large, full-screen) |
 | `title`                    | `String`   | Modal         | The title of the modal if custom head is not provided only |
-| `headerClasses`            | `String|Array|Object` | null | Additional classes to modal header |
+| `headerClasses`            | `String,Array,Object` | null | Additional classes to modal header |
 | `hideHeader`               | `Boolean`  | false         | If you dont need the header at all |
-| `bodyClasses`              | `String|Array|Object` | null | Additional classes the modal body |
-| `footerClasses`            | `String|Array|Object` | null | Additional classes the modal footer |
+| `bodyClasses`              | `String,Array,Object` | null | Additional classes the modal body |
+| `footerClasses`            | `String,Array,Object` | null | Additional classes the modal footer |
 | `hideFooter`               | `Boolean`  | false         | If you dont need the footer at all |
 | `closeOnOverlayClick`      | `Boolean`  | false         | If you need to enable/disable the modal overlay click |
 | `closeOnEscape`            | `Boolean`  | false         | If you want to enable/disable closing the modal on press escape button |

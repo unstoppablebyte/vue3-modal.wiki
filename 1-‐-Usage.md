@@ -39,6 +39,7 @@ app.use(Modal);
 | `closeOnEscape`            | `Boolean`  | false         | If you want to enable/disable closing the modal on press escape button |
 | `lockHtmlScroll`           | `Boolean`  | false         | You you need when modal is opened/close to disable scroll on the html element |
 | `transition`               | `String`   | fade          | The modal open/close transition. By default the transition css is not imported in the modal style and will only perform show/hide effect. to include the modal-transitions.css file.
+| `modalClassName`           | `String`   | modal         | The modal general class. Example and default is 'modal' if you change to 'extra' for example all classes will be changed to (extra, extra-dialog, extra-header, extra-body, extra-footer, ...etc).
 
 ## transitions
 ```
